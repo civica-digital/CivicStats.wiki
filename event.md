@@ -1,4 +1,5 @@
 GET
+Saves an event on the database
 
 params:
 pid(String): Nombre del repositorio del proyecto
