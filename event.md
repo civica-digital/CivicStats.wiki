@@ -2,8 +2,8 @@ GET
 Saves an event on the database
 
 params:
-pid(String): Nombre del repositorio del proyecto
-event(String): Nombre del evento
+-pid(String): Name of project repository
+-event(String): Event name
 
 /event?pid=test&event=awesome
 ```
