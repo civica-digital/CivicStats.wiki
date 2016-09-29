@@ -2,10 +2,9 @@ GET
 Shows the timeline of events registered on such projects
 
 params
-pid(String): Repositorio del proyecto
-period(String): Periodo a agrupar datos (year, month, day, hour, minute)
-
-event(String)-Opcional: Nombre del evento
+- pid(String): Name of project repository
+- period(String): Time period to group data by (year, month, day, hour, minute)
+- event(String)-Optional: Event name to find data from
 
 localhost:5000/timeline?pid=test
 ```
